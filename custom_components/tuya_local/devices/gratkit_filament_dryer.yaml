@@ -212,6 +212,7 @@ entities:
 
   - entity: light
     translation_key: display
+    category: config
     dps:
       - id: 110
         type: boolean
